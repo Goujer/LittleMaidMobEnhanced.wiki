@@ -1,1 +1,1 @@
-Using the Trigger Select GUI causes a crash.
+Using the Trigger Select GUI causes a crash with some other mods or in the non-SDK enviornment; more tests are needed.
