@@ -1,7 +1,6 @@
 * Add spawn support in mod biomes. ~DONE~
 * Switch to the Forge config style. ~DONE~
 * Add the ability to toggle maid noises. ~DONE~
-
 * Add in-game config menu.
 * Make it so maids know to avoid cactus, lava, extreme falls and possibly other hazards.
 * Add new types of maids such as miner or tree cutter.
