@@ -5,4 +5,3 @@
 * Make it so maids know to avoid cactus, lava, extreme falls and possibly other hazards.
 * Add new types of maids such as miner or tree cutter.
 * Create order to the mess that is all those models, skins and armors.
-* Make Name Tags work.
