@@ -10,3 +10,4 @@
 * Fix problems with Aether II.
 * Make sense out of the settings.
 * Fix issue that may prevent maids from spawning based on the population of other mobs.
+* Add helmets
