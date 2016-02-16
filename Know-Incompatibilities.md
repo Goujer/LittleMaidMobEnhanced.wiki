@@ -1,1 +1,1 @@
-Aether II: Whenever a maid takes damage the game crashes.
+None known at this time, please report any to the issues section and I will do my best to fix them if possible.
