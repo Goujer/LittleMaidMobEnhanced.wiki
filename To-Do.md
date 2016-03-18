@@ -5,3 +5,4 @@
 * Make sense out of the settings.
 * Fix issue that may prevent maids from spawning based on the population of other mobs.
 * Add helmets
+* Ripper maids do not pick up wool.
