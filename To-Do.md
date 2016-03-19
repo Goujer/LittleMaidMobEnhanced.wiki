@@ -6,3 +6,4 @@
 * Fix issue that may prevent maids from spawning based on the population of other mobs.
 * Add helmets
 * Ripper maids do not pick up wool.
+* Make it so maids that go out to do tasks only do so within the range of the player.
