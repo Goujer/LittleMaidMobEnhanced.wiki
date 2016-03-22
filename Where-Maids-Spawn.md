@@ -1,31 +1,31 @@
-Based on the biomes that maids spawned in vanilla Minecraft and the ones they didn't the following lists can be generated:
+Based on the biomes that maids spawned in the original X and NX versions the following lists can be made:
 
-Favored Biome Types/Will Spawn in:
+###Favored Biome Types/Will Spawn in:
 * Hot
+* Cold
+* Wet
 * Dry
-* Sandy
-* Plains
 * Savanna
-* Sparse
+* Coniferous
+* Lush
 * Mushroom
 * Forest
-* Wet
-* Swamp
-* Cold
-* Coniferous
+* Plains
+* Sandy
+* Snowy
+* Beach
 
-Unfavored Biome Types/Will not Spawn in:
+###Unfavored Biome Types/Will not Spawn in:
 * Ocean
 * Mountain
 * Hills
 * River
-* Beach
 * End
 * Nether
 * Jungle
-* Snowy
 * Mesa
 * Dead
 * Spooky
+* Magical
 
-Feel free to dispute if you feel a certain biome should be added.
+Feel free to dispute if you feel a certain biome type should be added or removed.
