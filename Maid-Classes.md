@@ -18,10 +18,12 @@ Maids become Fencers when the player puts a sword in the top left slot of their 
 ###Bloodsucker (Axe)
 Maids will become Blooksuckers when an axe is placed into the top left slot of their inventory while they are waiting and given a sugar. Blood suckers behave the same to Fencers except they will attack any entity deemed to be hostile or neutral. (Note these definitions can be changed when a maid is right clicked on with a book)
 
-###Archer
+###Archer (Bow)
+Maids become archers if a bow is placed in the top left of their inventory. They will use arrows to shoot mobs using the same AI as a skeleton; not the greatest but it will get the job done.
 
-
-###Blazingstar
+###Blazingstar (Bow and Flint&Steel)
+Maids will become Blazingstars the same way you make them an Archer only after the bow you place a Flint and Steel.
+Blazing stars are the Archer equivilant of a Bloodsucker, they will attack anything deemed hostile or neutral. (Note these definitions can be changed when a maid is right clicked on with a book) **At this point in time Blazingstars will set themselves on fire if they shoot an arrow at a mob that is currently on fire**
 
 ##Gathering Classes
 ###Ripper/TNT-D
