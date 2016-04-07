@@ -1,5 +1,5 @@
 * Make it so maids know to avoid cactus, lava, extreme falls and possibly other hazards.
-* Create order to the mess that is all those models, skins and armors.
+* Create order to the mess that is all those models, skins and armors. (removing them all might be best option)
 * Try to make the maid avatar rely less on code from the player entity.
 * Make sense out of the settings.
 * Fix issue that may prevent maids from spawning based on the population of other mobs.
@@ -9,3 +9,4 @@
 * Prevent Blazingstar Maids from catching fire when they shoot a mob that is on fire. (Needs more testing)
 * Miner Maid
 * Cutter Maid
+* Improve door opening/closing AI
