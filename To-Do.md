@@ -10,3 +10,4 @@
 * Miner Maid
 * Cutter Maid
 * Improve door opening/closing AI
+* Make lead replace string. (Maybe)
