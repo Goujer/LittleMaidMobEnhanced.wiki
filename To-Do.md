@@ -11,3 +11,4 @@
 * Cutter Maid
 * Improve door opening/closing AI
 * Make lead replace string. (Maybe)
+* Make waiting maids stop doing their jobs.
