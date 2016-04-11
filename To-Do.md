@@ -13,3 +13,4 @@
 * Make lead replace string. (Maybe)
 * Make waiting maids stop doing their jobs.
 * Add and fix farmer maid from Verclene's respiratory.
+* Can't set maid as a miner with wooden tools.
