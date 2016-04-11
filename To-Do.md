@@ -12,3 +12,4 @@
 * Improve door opening/closing AI
 * Make lead replace string. (Maybe)
 * Make waiting maids stop doing their jobs.
+* Add and fix farmer maid from Verclene's respiratory.
