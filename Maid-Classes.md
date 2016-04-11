@@ -26,11 +26,16 @@ Maids will become Blazingstars the same way you make them an Archer only after t
 Blazing stars are the Archer equivilant of a Bloodsucker, they will attack anything deemed hostile or neutral. (Note these definitions can be changed when a maid is right clicked on with a book) **At this point in time Blazingstars will set themselves on fire if they shoot an arrow at a mob that is currently on fire**
 
 ##Gathering Classes
-###Ripper/TNT-D
-###Miner
+###Ripper/TNT-D (Sheers)
+Rippers are created by giving a waiting maid a sugar with a pair of shears in the top left most slot of their inventory. Ripper maids will sheer any sheep they see and will collect their wool. If a creeper or lit TNT come by a Ripper the maid will glow red and enter TNT-D mode. While in TNT-D mode the maid will bolt at and circle around the creeper preventing them from exploding, in the case of a lit TNT block the maid will disarm it, making it disappear.
+
+###Miner (Pickaxe)
+Miner maids are created by giving a waiting maid a sugar with a pickaxe or user defined pickaxe in the top left most slot of their inventory. Miner maids will follow you and will do their best to help you mine any ores that you come across in your adventures that they can mine with their current pickaxe, collecting both the drops and the EXP. Their mine time and selection is all based on the same equation as the players own mining equation. They are fully compatible with the enchantments Silk Touch and Fortune as well. Using Trigger Select you can tell Miner maids any additional blocks you would like them to mine such as obsidian or even stone.
 
 ##Crafting Classes
-###Cook
+###Cook (Flammable Object) 
+Giving a maid in waiting mode a flammable object, like wood or coal,
+
 ###Pharmacist
 
 ##Assistant Classes
@@ -40,4 +45,4 @@ Blazing stars are the Archer equivilant of a Bloodsucker, they will attack anyth
 
 ##Varient Classes
 ###Freedom
-###Sentry
+###Tracer
