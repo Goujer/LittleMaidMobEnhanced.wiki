@@ -36,12 +36,12 @@ Miner maids are created by giving a waiting maid a sugar with a pickaxe or user 
 ###Cook (Flammable Object) 
 Giving a maid in waiting mode a flammable object, like wood or coal,
 
-###Pharmacist
+###Pharmacist (Alchemy ingredients)
 
 ##Assistant Classes
-###Torcher
-###Healer
-###Demolitionist
+###Torcher (Torch)
+###Healer (Healing Items)
+###Demolitionist (TNT)
 
 ##Varient Classes
 ###Freedom
