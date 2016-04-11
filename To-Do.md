@@ -7,7 +7,6 @@
 * Make it so maids that go out to do tasks (Torchers/Miners) only do so within the range of the player.
 * Allow maids to take sugar from chests (could make a good pair with Tekkit)
 * Prevent Blazingstar Maids from catching fire when they shoot a mob that is on fire. (Needs more testing)
-* Miner Maid
 * Cutter Maid
 * Improve door opening/closing AI
 * Make lead replace string. (Maybe)
