@@ -28,4 +28,5 @@ Based on the biomes that maids spawned in the original X and NX versions the fol
 * Spooky
 * Magical
 
+Technically speaking the list was not entirely generated from the X and NX versions, some were added to add more maids in places that make sense such as on beaches or snowy plains.
 Feel free to dispute if you feel a certain biome type should be added or removed.
