@@ -1,4 +1,8 @@
-1.3.4 (Needs compiling)
+1.4
+* Miner Maids
+* Some more AI improvements
+
+1.3.4 (Buggy)
 * All maid classes will go out of their way to pick up items related to their jobs, as well as sugar of course.
 * The biome selection process has been reworked to be less taxing on the computer.
 * Maids will now spawn in biomes that make more sense.
