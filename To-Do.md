@@ -1,6 +1,6 @@
 * Make it so maids know to avoid cactus, lava, extreme falls and possibly other hazards.
-* Create order to the mess that is all those models, skins and armors. (removing them all might be best option)
-* Try to make the maid avatar rely less on code from the player entity.
+* Make a better GUI for selecting models and armor.
+* Port NX's zip loader and put all of the pre-installed stuff into a zip.
 * Make sense out of all of the settings.
 * Fix issue that may prevent maids from spawning based on the population of other mobs.
 * Add helmets
@@ -11,6 +11,7 @@
 * Improve door opening/closing AI
 * Make lead replace string. (Maybe)
 * Make waiting maids stop doing their jobs.
-* Add and fix farmer maid from Verclene's respiratory.
+* Add and fix farmer maid from NX.
 * Can't set maid as a miner with wooden tools.
 * Add search to Trigger Select gui.
+* Make maid spawn egg extend ItemMonsterPlacer
