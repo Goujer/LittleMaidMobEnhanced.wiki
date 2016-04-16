@@ -1,3 +1,7 @@
+1.4.1
+* Improved Miner AI in freedom mode.
+* Added a universal pickup list in TriggerSelect
+
 1.4
 * Miner Maids
 * Some more AI improvements
