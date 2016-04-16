@@ -3,3 +3,6 @@ A: The version of the LittleMaidMob that this was forked from had just about all
   
 Q: "I still need the sound pack for this right?"  
 A: Actually you don't, the sound pack is built in.
+
+Q: "Is this compatible with multiplayer?"
+A: I really have no clue, right now I don't have the means to test if it is so I'm relying on you guys for that.
