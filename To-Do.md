@@ -1,6 +1,5 @@
 * Make it so maids know to avoid cactus, lava, extreme falls and possibly other hazards.
 * Make a better GUI for selecting models and armor.
-* Port NX's zip loader and put all of the pre-installed stuff into a zip.
 * Make sense out of all of the settings.
 * Fix issue that may prevent maids from spawning based on the population of other mobs.
 * Add helmets
