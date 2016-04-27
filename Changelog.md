@@ -1,3 +1,7 @@
+1.4.2 (Beta)
+* All preinstalled textures have been removed. (Downloadable as a separate zip)
+* Textures and models can be loaded from zip files in the mods folder like in the other versions.
+
 1.4.1
 * Improved Miner AI in freedom mode.
 * Added a universal pickup list in TriggerSelect.
