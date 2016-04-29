@@ -4,7 +4,7 @@ As a side note please know that adding AI-modes is at this time not supported, t
 
 ### Extra notes for adding new models in this version
 ---
-Every model class must override the following constructor
+Please have your model class override the following constructor
 ```java
 public ModelClassNameHere(StringBuilder hack) {
 	super(hack); // optional line
