@@ -11,6 +11,5 @@
 * Make lead replace string. (Maybe)
 * Make waiting maids stop doing their jobs.
 * Add and fix farmer maid from NX.
-* Can't set maid as a miner with wooden tools.
 * Add search to Trigger Select gui.
 * Make maid spawn egg extend ItemMonsterPlacer
