@@ -1,10 +1,15 @@
+1.4.3 (Beta)
+* AI modes should now be loadable from zip files. I have no way of testing this right now so yeah.
+* You can use a wooden pickaxe to set a maid in Miner mode.
+* Thank you again Verclene.
+
 1.4.2 (Beta)
 * All preinstalled textures have been removed. (Downloadable as a separate zip)
 * Textures and models can be loaded from zip files in the mods folder like in the other versions.
 * Thank you Verclene
 
 1.4.1
-* Improved Miner AI in freedom mode.
+* F-Miners no longer try to walk away while mining.
 * Added a universal pickup list in TriggerSelect.
 
 1.4
