@@ -13,3 +13,4 @@
 * Add and fix farmer maid from NX.
 * Add search to Trigger Select gui.
 * Make maid spawn egg extend ItemMonsterPlacer
+* Make the debug prints more sophisticated.
