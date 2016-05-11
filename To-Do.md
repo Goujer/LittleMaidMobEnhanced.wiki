@@ -14,3 +14,4 @@
 * Add search to Trigger Select gui.
 * Make maid spawn egg extend ItemMonsterPlacer
 * Make the debug prints more sophisticated.
+* Integrate TriggerSelect, freedom, tracer, etc into the normal maid gui. (I hate gui...)
