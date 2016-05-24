@@ -44,8 +44,10 @@ Give a waiting maid some water bottles and potion ingredients, right click them 
 Giving a waiting maid a torch and right clicking her with a sugar will set her in Torcher mode. Torcher maids will go anywhere the light level is low enough to spawn hostile mobs and place a torch. This helps the player by making it unnecessary for the player to do it themselves. Rarely will torchers place their torches on a wall, so do not expect them to be placing them in visually appealing places.
 
 ###Healer (Healing Items)
-Waiting maids given a sugar with some sort of healing item in their inventory will set them in healer mode. Healer maids will take food or potions and force feed you them based upon your needs. Ex: Low hunger = they give you food. Low health = they give you a potion.
+Waiting maids given a sugar with some sort of healing item in their inventory will set them in healer mode. Healer maids will take food or splash potions and force feed you them based upon your needs. Ex: Low hunger = they give you food. Low health = they throw a splash potion.
+
 ###Demolitionist (TNT)
+A maid to make ISIS proud. Demolitionist maids are created by giving a waiting maid a TNT block and right clicking them with a sugar. When these maids take damage they will run up to the nearest hostile mob and blow themselves up. The extent of the explosion is determined by how much TNT is in their inventory.
 
 ##Varient Modes
 ###Freedom
