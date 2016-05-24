@@ -34,13 +34,17 @@ Miner maids are created by giving a waiting maid a sugar with a pickaxe or user 
 
 ##Crafting Modes
 ###Cook (Flammable Object) 
-Giving a maid in waiting mode a flammable object, like wood or coal,
+Giving a maid in waiting mode a flammable object, like wood or coal, and giving them a sugar will put them in cook mode. Cooks will take and cookable or shmeltable materials you give them and cook them in a furnace for you.
 
 ###Pharmacist (Alchemy ingredients)
+Give a waiting maid some water bottles and potion ingredients, right click them with a sugar and they will enter pharmacist mode. Pharmacist maids will go to a brewing stand and cycle through ingredients and water bottles/incomplete potions until they can't any more. The results are somewhat random.
 
 ##Assistant Modes
 ###Torcher (Torch)
+Giving a waiting maid a torch and right clicking her with a sugar will set her in Torcher mode. Torcher maids will go anywhere the light level is low enough to spawn hostile mobs and place a torch. This helps the player by making it unnecessary for the player to do it themselves. Rarely will torchers place their torches on a wall, so do not expect them to be placing them in visually appealing places.
+
 ###Healer (Healing Items)
+Waiting maids given a sugar with some sort of healing item in their inventory will set them in healer mode. Healer maids will take food or potions and force feed you them based upon your needs. Ex: Low hunger = they give you food. Low health = they give you a potion.
 ###Demolitionist (TNT)
 
 ##Varient Modes
