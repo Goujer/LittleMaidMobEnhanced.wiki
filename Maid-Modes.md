@@ -51,4 +51,7 @@ A maid to make ISIS proud. Demolitionist maids are created by giving a waiting m
 
 ##Varient Modes
 ###Freedom
+Freedom maids are made by right clicking a maid with a feather. Freedom maids will no longer follow you and will stick around the area they were set to freedom at. They will continue to act out their jobs until they are right clicked on with a feather again. Maids in this mode will have an F before their mode name.
+
 ###Tracer
+(Not Overwatch related) Tracer maids are created by right clicking on a maid with some Redstone dust. Tracer maids will stay by Redstone torches and will patrol redstone circuits. They will only leave the Redstone if their job requires them to and as soon as they are done they will return to the redstone. Maids in this mode will have a T before their mode name.
