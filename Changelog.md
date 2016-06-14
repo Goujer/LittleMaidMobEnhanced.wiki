@@ -1,3 +1,7 @@
+Next Update
+* Blazing Stars no longer set themselves on fire.
+* Fix for some models.
+
 1.4.3 (Beta)
 * AI modes should now be loadable from zip files. I have no way of testing this right now so yeah.
 * You can use a wooden pickaxe to set a maid in Miner mode.
