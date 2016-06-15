@@ -11,7 +11,6 @@
 * Make lead replace string. (Maybe)
 * Make waiting maids stop doing their jobs.
 * Add and fix farmer maid from NX.
-* Add search to Trigger Select gui.
 * Make maid spawn egg extend ItemMonsterPlacer
 * Make the debug prints more sophisticated.
 * Integrate TriggerSelect, freedom, tracer, etc into the normal maid gui. (I hate gui...)
