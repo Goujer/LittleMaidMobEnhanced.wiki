@@ -2,6 +2,7 @@ Next Update
 * Blazing Stars no longer set themselves on fire.
 * Fix for some models.
 * Searchbar for TriggerSelect
+* TriggerSelect will now contain all blocks, items and there variants.
 * Bug where maids couldn't be made miners with TriggerSelect defined picks.
 
 1.4.3 (Beta)
