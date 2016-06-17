@@ -14,3 +14,4 @@
 * Make Miner Mode maids an add-on for NX and RE.
 * Restructure and refractor mimic RE's structure and naming conventions to help improve addon support.
 * OS-tan texture addon.
+* Tooltips for config.
