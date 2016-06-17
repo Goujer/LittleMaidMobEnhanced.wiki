@@ -9,7 +9,6 @@
 * Improve door opening/closing AI
 * Make lead replace string. (Maybe)
 * Make waiting maids stop doing their jobs.
-* Add and fix farmer maid from NX.
 * Make maid spawn egg extend ItemMonsterPlacer
-* Make the debug prints more sophisticated.
 * Integrate TriggerSelect, freedom, tracer, etc into the normal maid gui. (I hate gui...)
+* Make Miner Mode maids an add-on for NX and RE.
