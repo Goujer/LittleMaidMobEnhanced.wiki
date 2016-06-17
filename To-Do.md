@@ -12,3 +12,4 @@
 * Make maid spawn egg extend ItemMonsterPlacer
 * Integrate TriggerSelect, freedom, tracer, etc into the normal maid gui. (I hate gui...)
 * Make Miner Mode maids an add-on for NX and RE.
+* Restructure and refractor mimic RE's structure and naming conventions to help improve addon support.
