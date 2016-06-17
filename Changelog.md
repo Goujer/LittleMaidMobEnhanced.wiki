@@ -6,6 +6,7 @@ Next Update
 * Bug where maids couldn't be made miners with TriggerSelect defined picks.
 * Debugging is more specific and will provide more details.
 * Added Spawn settings category for all of the spawn settings that require a restart.
+* Farmer Maids from NX and RE. 
 
 1.4.3 (Beta)
 * AI modes should now be loadable from zip files. I have no way of testing this right now so yeah.
