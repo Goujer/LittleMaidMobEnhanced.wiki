@@ -16,3 +16,6 @@
 * OS-tan texture addon.
 * Tooltips for config.
 * Revamp how maid's modes are set and possibly allow modes to be combined.
+* Miner maids will try to keep doing their jobs when put into wait mode.
+* Make TriggerSelect maid specific and possibly define all blocks and items maids can interact with.
+* Remove Freedom Mode resetting when maids are set to wait mode.
