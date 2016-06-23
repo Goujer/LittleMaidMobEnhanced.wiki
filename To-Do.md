@@ -15,3 +15,4 @@
 * Restructure and refractor mimic RE's structure and naming conventions to help improve addon support.
 * OS-tan texture addon.
 * Tooltips for config.
+* Revamp how maid's modes are set and possibly allow modes to be combined.
