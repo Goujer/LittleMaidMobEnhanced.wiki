@@ -1,12 +1,15 @@
 Next Update
 * Blazing Stars no longer set themselves on fire.
-* Fix for some addon models.
+* Fix for some add-on models.
 * Searchbar for TriggerSelect
-* TriggerSelect will now contain all blocks, items and there variants.
+* TriggerSelect will now contain all blocks, items and their variants.
 * Bug where maids couldn't be made miners with TriggerSelect defined picks.
 * Debugging is more specific and will provide more details.
 * Added Spawn settings category for all of the spawn settings that require a restart.
-* Farmer Maids from NX and RE. (All thanks goes to Verclene)
+* Farmer Maids from LMMNX and LMRE. (All thanks goes to Verclene)
+* AI-Modes can definitely be loaded by zip files.
+* Reorganization of files to somewhat mirror LMRE, to hopefully make add-ons more universal.
+* Back compatibility support for some add-ons from LMMX.
 
 1.4.3 (Beta)
 * AI modes should now be loadable from zip files. I have no way of testing this right now so yeah.
