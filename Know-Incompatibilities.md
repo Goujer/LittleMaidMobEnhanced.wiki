@@ -1,1 +1,1 @@
-None known at this time, please report any to the issues section and I will do my best to fix them if possible.
+Whistle Mod: This makes references to "littleMaidMobX/LMM_EntityLittleMaid" which the Transformer would normally be able to take care of but in this case the mod passes the "littleMaidMobX/LMM_EntityLittleMaid" class itself as an argument to a World method for finding entities. Currently I do not know how to modify the Transformer class to make it convert that sort of reference.
