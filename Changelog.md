@@ -1,4 +1,4 @@
-Next Update
+1.4.4
 * Blazing Stars no longer set themselves on fire.
 * Fix for some add-on models.
 * Searchbar for TriggerSelect
@@ -11,6 +11,7 @@ Next Update
 * Reorganization of files to somewhat mirror LMRE, to hopefully make add-ons more universal.
 * Back compatibility support for some add-ons from LMMX.
 * Tooltips for Config.
+* Confirmed Multiplayer functionality.
 
 1.4.3 (Beta)
 * AI modes should now be loadable from zip files. I have no way of testing this right now so yeah.
