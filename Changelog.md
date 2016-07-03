@@ -10,6 +10,7 @@ Next Update
 * AI-Modes can definitely be loaded by zip files.
 * Reorganization of files to somewhat mirror LMRE, to hopefully make add-ons more universal.
 * Back compatibility support for some add-ons from LMMX.
+* Tooltips for Config.
 
 1.4.3 (Beta)
 * AI modes should now be loadable from zip files. I have no way of testing this right now so yeah.
