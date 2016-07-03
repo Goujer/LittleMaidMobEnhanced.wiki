@@ -21,3 +21,5 @@
 * Rewrite Miner mode.
 * Add Japanese Tooltips.
 * TNT drop option for TNT maids.
+* Miner Maids use correct tools automatically.
+* Miner Maids can use shovels and dirt.
