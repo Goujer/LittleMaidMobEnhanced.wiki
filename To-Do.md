@@ -19,4 +19,5 @@
 * Make TriggerSelect maid specific and possibly define all blocks and items maids can interact with.
 * Let maids see through grass.
 * Rewrite Miner mode.
-* Add Japanese Tooltips
+* Add Japanese Tooltips.
+* TNT drop option for TNT maids.
