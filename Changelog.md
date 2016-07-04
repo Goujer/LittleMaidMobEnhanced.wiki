@@ -1,3 +1,7 @@
+Next Update
+* Miner and Torcher maids will stop doing their jobs while waiting.
+* Miner and Torcher maids AI is more resource friendly.
+
 1.4.4
 * Blazing Stars no longer set themselves on fire.
 * Fix for some add-on models.
