@@ -15,11 +15,10 @@
 * Restructure and refractor mimic RE's structure and naming conventions to help improve addon support.
 * OS-tan texture addon.
 * Revamp how maid's modes are set and possibly allow modes to be combined.
-* Miner maids will try to keep doing their jobs when put into wait mode. (Rewrite Miner Mode)
 * Make TriggerSelect maid specific and possibly define all blocks and items maids can interact with.
 * Let maids see through grass.
-* Rewrite Miner mode.
 * Add Japanese Tooltips.
 * TNT drop option for TNT maids.
 * Miner Maids use correct tools automatically.
 * Miner Maids can use shovels and dirt.
+* Miner maids damage their picks correctly.
