@@ -20,5 +20,6 @@
 * Add Japanese Tooltips.
 * TNT drop option for TNT maids.
 * Miner Maids use correct tools automatically.
-* Miner Maids can use shovels and dirt.
+* Miner Maids can use shovels and dig dirt.
 * Miner maids damage their picks correctly.
+* Figure out someway to cooperate more with Verclene's code.
