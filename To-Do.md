@@ -23,3 +23,4 @@
 * Miner Maids can use shovels and dig dirt.
 * Miner maids damage their picks correctly.
 * Figure out someway to cooperate more with Verclene's code.
+* Get maid Porter working with LMME.
