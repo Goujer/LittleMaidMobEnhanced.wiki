@@ -4,11 +4,11 @@
 * Fix issue that may prevent maids from spawning based on the population of other mobs.
 * Add helmets (Verclene did this)
 * Make it so maids that go out to do tasks (Torchers/Miners) only do so within the range of the player.
-* Allow maids to take sugar from chests (could make a good pair with Tekkit)
+* Add options to allow maids to take sugar from chests.
 * Cutter Maid
 * Improve door opening/closing AI
 * Make lead replace string. (Maybe)
-* Make maid spawn egg extend ItemMonsterPlacer
+* Make maid spawn egg extend ItemMonsterPlacer (1.8.9)
 * Integrate TriggerSelect, freedom, tracer, etc into the normal maid gui. (I hate gui...)
 * Make Miner Mode maids an add-on for NX and RE.
 * Restructure and refractor mimic RE's structure and naming conventions to help improve addon support.
