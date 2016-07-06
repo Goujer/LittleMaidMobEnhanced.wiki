@@ -1,7 +1,7 @@
 * Make it so maids know to avoid cactus, lava, extreme falls and possibly other hazards.
 * Make a better GUI for selecting models and armor.
 * Make sense out of all of the settings.
-* Fix issue that may prevent maids from spawning based on the population of other mobs.
+* Fix issue that prevents maids from spawning based on the population of other mobs. (Not really fixable)
 * Add helmets (Verclene did this)
 * Make it so maids that go out to do tasks (Torchers/Miners) only do so within the range of the player.
 * Add options to allow maids to take sugar from chests.
