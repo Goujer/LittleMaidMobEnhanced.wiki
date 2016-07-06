@@ -13,6 +13,9 @@ A: In theory it should, in practicality I think so, but there might be some issu
 Q: "Can I move from this version to X/NX/RE and vise versa."
 A: No, unfortunately right now moving between any other version of the mod has resulted in disappearing maids. Verclene has a tool for moving maids between NX and RE so someday in the future I may look to use that as a base for moving maids from X to E as that would be where the largest group of users is coming, with E to NX support being added later to help those users.
 
+Q: "My ingame config has a ton of duplicate settings that make no sense!?"
+A: The product of my laziness, I'm still figuring out all of the settings myself and I am adding new descriptions when possible but this unfortunately does not delete previous instances of the setting from the config. If you delete the lmmx.cfg in your .minecraft/config folder it will switch it back to default and order will be restored.
+
 Q: "When are you going to switch to 1.8.9/1.9?"  
 A: Upon making this version I committed three things to myself:  
    1. I would never support the newest version of Minecraft.  
